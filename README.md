@@ -51,7 +51,8 @@ Strategy: hold the stock on days the model predicts "up" and stay in cash otherw
 
 Most important features: `rsi_lag1`, `volume_change`, `price_to_ma20`.
 
-<!-- Add your backtest chart here: drag the image into GitHub's editor, or save it as images/backtest.png and use: ![Backtest](images/backtest.png) -->
+<img width="557" height="413" alt="chart" src="https://github.com/user-attachments/assets/19a4fdd8-40d2-46a8-93c1-36e8b4a04524" />
+
 
 ### What the results mean
 
